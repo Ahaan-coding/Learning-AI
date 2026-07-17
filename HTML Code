@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Learning AI</title>
+    </head>
+    <body>
+<h1>Learning AI</h1>
+
+<h2>How AI Works</h2>
+<ul>
+    <li>AI is just pattern recognition with a fancy suit on, it scans the web for patterns and does it really quickly giving the output.
+</ul>
+<h2>How to Prompt the right way</h2>
+<ol>
+    <li>Role: Tell it who you want it to be like
+    <li>Context: Give it all background info
+    <li>Command: Tell it what you want it to do(be specific)
+    <li>Format: Tell the form you want the output in
+    
+</ol>
+<ul>
+    <li><B>USE ONE AI TOOL AND DONT SWITCH</B></LI>
+</ul>
+<h4>Top 3 AI Platforms</h4>
+<ol>
+    <li>Claude: Writing, Creative Work, Deep thinking, Code
+    <li>Gemini: Research
+    <li>ChatGPT: Overall
+</ol>
+<h2>How to Pull Prompt</h2>
+<ol>
+    <li>Give it the role and the context
+    <li>Give it the outcome based objective
+    <li>Ask it to interview you(Prompt: Ask me all the questions you need to create this for me, and then give it back to me in a table
+    <li>Use Voice to Text to answer all the questions
+</ol>
+<p><b>Use SPEC driven devlopment</b></p>
+<h2>How to Master prompts for every role in your life</h2>
+<ol>
+    <li>Ask it to interview you(Prompt: I want to create a Master Prompt for my role as (____) and ask me all the questions you need for you to create it)
+    <li>Answer with voice to text
+    <li>Refine
+    <li>Lastly save it as a PDF so you don't have it do it every single time
+</ol>
+<h2>How to Build a System Prompt</h2>
+<ol>
+    <li>Have AI ask you questions
+    <li>Answer them
+    <li>Refine
+    <li>Copy the system prompt into a Claude project
+</ol>
+<ul>
+<li><b>Search on Google: System prompts and models of AI tools on Github</b></li>
+    
+</ul>
+<h2>How to Future-Proof yourself</h2>
+<ol>
+    <li>Follow Top-prospects in your field
+    <li>Schedule thinking blocks for the future
+    <li>Collaborate and care
+</ol>
+<ul>
+    <li>Books to become a millionare: Secrects of the millionare mind, Think and Grow rich, A happy pocket full of money.
+</ul>
+
+    </body>
+</html>
